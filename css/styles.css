@@ -1,0 +1,157 @@
+/* ===for the entire site this changes the page=== */
+body {
+    background-color: #1e1e2f;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    text-align: center; /* ensures all text is centered */
+}
+
+/* === Main Container === */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* === just the header === */
+header {
+    background-color: #282a36;
+    padding: 30px 0;
+    border-bottom: 2px solid #5cc4e4;
+}
+
+header img {
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 50%;
+    border: 4px solid #5cc4e4;
+    box-shadow: 0 4px 12px rgb(250, 250, 250);
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+header h1 {
+    color: #5cc4e4;
+    margin: 15px 0 5px;
+}
+
+header p {
+    color: #aaa;
+    font-size: 1.1em;
+}
+
+/* === My Section Titles === */
+section h2 {
+    color: #5cc4e4;
+    border-bottom: 2px solid #295f7a;
+    padding-bottom: 5px;
+    margin-top: 30px;
+    display: inline-block; /* keeps the underline tight n together */
+}
+
+/* === this is for the Skills List === */
+section ul {
+    list-style: none;               /* remove default bullets */
+    padding: 0;
+    margin: 0 auto;
+    display: flex;                  /* make it horizontal */
+    flex-wrap: wrap;                /* wrap on smaller screens */
+    justify-content: center;        /* center items */
+    gap: 10px;                      /* space between items */
+}
+
+section ul li {
+    background-color: rgba(92, 196, 228, 0.15);
+    border: 1px solid #5cc4e4;
+    border-radius: 8px;
+    padding: 8px 16px;
+    color: #f5f5f5;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+section ul li:hover {
+    background-color: rgba(92, 196, 228, 0.3);
+    transform: scale(1.05);
+}
+
+}
+
+/* === linking to other sites ie get hub === */
+a {
+    color: #5cc4e4; /* default link color */
+    text-decoration: none;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+a:hover {
+    color: #00ffff;
+    text-shadow: 0 0 8px #00ffff;
+}
+
+/* === Project Links === */
+section ul li a {
+    color: #ca6dff; /* gold/yellow accent for project links */
+    font-weight: bold;
+}
+
+section ul li a:hover {
+    color: #fff;
+    text-shadow: 0 0 10px #ffd166;
+}
+
+/* === Contact Section (phone, email, LinkedIn) === */
+footer a {
+    color: #5cc4e4;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: #00ffff;
+    text-shadow: 0 0 6px #00ffff;
+}
+
+/* === Optional: Different colors for specific contact types === */
+footer a[href^="tel:"] {
+    color: #4f51dd; /* light green for phone */
+}
+
+footer a[href^="mailto:"] {
+    color: #4f51dd; /* soft red for email */
+}
+
+footer a[href*="linkedin"] {
+    color: #4f51dd; /* LinkedIn blue */
+}
+
+footer a[href^="tel:"]:hover,
+footer a[href^="mailto:"]:hover,
+footer a[href*="linkedin"]:hover {
+    text-shadow: 0 0 8px currentColor;
+}
+
+
+a:hover {
+    color: #00ffff;
+    text-shadow: 0 08px #00ffff;
+}
+
+
+a:hover {
+    color: #00ffff;
+    text-decoration: underline;
+}
+
+/* === end of my Footer === */
+footer {
+    background-color: #282a36;
+    padding: 20px;
+    color: #ccc;
+    margin-top: 40px;
+    border-top: 2px solid #5cc4e4;
+    font-size: 0.95em;
+}
